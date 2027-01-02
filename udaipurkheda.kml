@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+   <GroundOverlay>
+      <name><![CDATA[udaipurkheda ]]></name>
+      <description><![CDATA[Created by Map Over Pro by Core Software Design. V1.0]]></description>
+      <Icon>
+         <href>files/udaipurkheda-page-001 (1).jpg</href>
+      </Icon>
+      <LatLonBox>
+         <north>25.98772864799858</north>
+         <south>25.96401568277129</south>
+         <east>74.83005194102391</east>
+         <west>74.80945210861553</west>
+         <rotation>-0.19068543612957</rotation>
+      </LatLonBox>
+      <ExtendedData class="java.util.ArrayList" xmlns:tie="urn:tiepoints">
+         <tie:tiepoint>
+            <tie:image>0,0</tie:image>
+            <tie:geo>74.809413,25.987694</tie:geo>
+         </tie:tiepoint>
+         <tie:tiepoint>
+            <tie:image>2481,3192</tie:image>
+            <tie:geo>74.830091,25.964050</tie:geo>
+         </tie:tiepoint>
+      </ExtendedData>
+   </GroundOverlay>
+</kml>
